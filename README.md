@@ -43,7 +43,7 @@ Butuh Node.js 18+ dan sebuah project Supabase.
 | `MAX_FILE_SIZE_MB` | batas ukuran yang ditegakkan server (default `50`) |
 | `NEXT_PUBLIC_MAX_FILE_SIZE_MB` | batas ukuran yang ditampilkan/dicek di UI; samakan dengan `MAX_FILE_SIZE_MB` |
 | `CRON_SECRET` | secret untuk `/api/cleanup` (header `Authorization: Bearer <CRON_SECRET>`) |
-| `APP_URL`, `NEXT_PUBLIC_APP_URL` | URL publik aplikasi, dipakai untuk membuat link share |
+| `APP_URL`, `NEXT_PUBLIC_APP_URL` | ada di `.env.example` tapi belum dipakai kode; link share dibuat dari origin browser (`window.location.origin`) |
 
 ## API
 
